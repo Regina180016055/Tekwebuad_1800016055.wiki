@@ -10,13 +10,16 @@ Kelebihan NodeJS :
 
 
 # ***Ekosistem sistem operasi pada perangkat***
-
+Gambar
 ![](![ekosistem komp](https://user-images.githubusercontent.com/62317330/76924693-bf1a1080-6909-11ea-8c13-defd86b16344.png))
 
+Gambar
 ![](![e](https://user-images.githubusercontent.com/62317330/76924654-a01b7e80-6909-11ea-8e7a-9446724726de.png))
 
+Gambar
 ![](![ek](https://user-images.githubusercontent.com/62317330/76924676-af9ac780-6909-11ea-9dba-76cdd4025ecd.png))
 
+Gambar
 ![](![ek2](https://user-images.githubusercontent.com/62317330/76924683-b6c1d580-6909-11ea-96d0-b0820538e502.png))
 
 
