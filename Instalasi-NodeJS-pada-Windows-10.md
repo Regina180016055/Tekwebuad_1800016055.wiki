@@ -13,6 +13,8 @@ Kelebihan NodeJS :
 
 ![](![ekosistem komp](https://user-images.githubusercontent.com/62317330/76924693-bf1a1080-6909-11ea-8c13-defd86b16344.png))
 
+![](![ss](https://user-images.githubusercontent.com/62317330/76926998-6b5ef580-6910-11ea-8ece-a204a28959f4.png))
+
 # ***Instalasi NodeJS pada Windows 10***
 
 Langkah-Langkah Untuk Melakukan Instalasi NodeJS pada Windows 10 :
