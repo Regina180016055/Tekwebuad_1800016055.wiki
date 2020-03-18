@@ -31,3 +31,5 @@ Langkah-Langkah Untuk Melakukan Instalasi NodeJS pada Windows 10 :
 # ***Mencantumkan Screenshot Hasil Dari Install NodeJS***
 
 ![](![screen-11 02 29 18 03 2020](https://user-images.githubusercontent.com/62317330/76924713-d0631d00-6909-11ea-9491-2e1b83ff738d.png))
+
+![](![ekosis_fixs](https://user-images.githubusercontent.com/62317330/76926513-28505280-690f-11ea-910b-c662cda6b2a0.png))
