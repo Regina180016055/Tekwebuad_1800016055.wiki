@@ -10,8 +10,8 @@ Kelebihan NodeJS :
 
 
 # ***Ekosistem sistem operasi pada perangkat***
-Gambar
-![](![ekosistem komp](https://user-images.githubusercontent.com/62317330/76924693-bf1a1080-6909-11ea-8c13-defd86b16344.png))
+Gambar Screenshot Ekosistem Sistem operasi
+![](![ekosis_fixs](https://user-images.githubusercontent.com/62317330/76926513-28505280-690f-11ea-910b-c662cda6b2a0.png))
 
 
 # ***Instalasi NodeJS pada Windows 10***
