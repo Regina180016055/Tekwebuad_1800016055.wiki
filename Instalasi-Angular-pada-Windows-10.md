@@ -9,6 +9,9 @@
 2. Buka cmd, masuk ke dalam folder atau lokasi tempat ingin di install angular, lalu masukkan perintah "*npm install -g @angular/cli*", kemudian tunggu proses instalasi berlangsung hingga selesai.
 ![](![WhatsApp Image 2020-03-28 at 13 59 21](https://user-images.githubusercontent.com/62317330/77816299-b6d98680-70fc-11ea-9ad9-8df243bf079e.jpeg))
 
+3. Setelah selesai proses instalasi angular, cek angular apakah sudah terinstal dengan mengetik perintah " *ng --version* "
+![](![WhatsApp Image 2020-03-28 at 19 08 28](https://user-images.githubusercontent.com/62317330/77821789-d76b0600-7127-11ea-8c8b-ffa6a3c84e8b.jpeg))
+
 3. Sebelum membuat project angular, pada windows terlebih dahulu membuka *run*-lalu ketik *appdat*a- lalu buka folder *roaming* -buka folder *npm*- lalu klik url lokasi saat ini. Kemudian, cari *edit the system enviroment variables*  di windows eksplorer- klik *enviroment variables* - klik 2 kali *path*- lalu klik *new* - kemudian copy url lokasi tadi. Dilanjutkan dengan membuka folder *npm* pada- klik *node_moduls/@angular/cli/bin* - lalu copy url lokasi saat ini. kemudian copy url dengan proses yang sama seperti sebelumnya. Dengan begitu akan bisa membuat new angular.
 ![](![WhatsApp Image 2020-03-28 at 16 09 12](https://user-images.githubusercontent.com/62317330/77818638-ef825b80-710e-11ea-955a-7d7683b3a52f.jpeg))
 
