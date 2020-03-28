@@ -21,8 +21,14 @@ Angular adalah sebuah framework javascript yang memungkinkan kita membuat reakti
 6. Lalu, muncul tampilan seperti gambar dibawah.
 ![](![WhatsApp Image 2020-03-28 at 14 20 27](https://user-images.githubusercontent.com/62317330/77816666-5f88e580-70ff-11ea-8dd2-cf013dd55b02.jpeg))
 
-7. Untuk mengembangkan project yang telah dibuat atau untuk mengedit dan menambahkan design dan slain sebagainya pada project maka buka folder project pada lokasi yg telah ditentukan (buka folder Tekweb1800016055 di local disk c/matriks), lalu buka folder src dan dilanjutkan membuka file index.html . Pada file index diedit dengan sekehendak hati.
-![](![WhatsApp Image 2020-03-28 at 14 27 25](https://user-images.githubusercontent.com/62317330/77816755-49c7f000-7100-11ea-88ed-ffcd9bb44d60.jpeg))
+7. Untuk mengembangkan project yang telah dibuat atau untuk mengedit dan menambahkan design dan lain sebagainya pada project, maka buka folder project pada lokasi yg telah ditentukan (buka folder Tekweb1800016055 di local disk c/matriks), lalu buka folder src dan dilanjutkan dengan membuka folder app, kemudian buka file ketiga file yaitu: app.component.ts, app.component.html, dan app.module.ts.
+![](![WhatsApp Image 2020-03-28 at 15 41 39](https://user-images.githubusercontent.com/62317330/77818118-e8f1e500-710a-11ea-92bb-9a6aa87a7f38.jpeg))
 
-8. Hasil edit akan ditampilkan pada host.
-![](![WhatsApp Image 2020-03-28 at 14 30 50](https://user-images.githubusercontent.com/62317330/77816820-146fd200-7101-11ea-85c4-908affa0c172.jpeg))
+8. Selanjutnya, buat file html dengan nama halaman-utama.html yang disimpan pada folder app.
+![](![WhatsApp Image 2020-03-28 at 15 45 19](https://user-images.githubusercontent.com/62317330/77818148-28b8cc80-710b-11ea-8f64-f8b4bbf039c8.jpeg))
+
+9. Kemudian, buka file app.component.ts yg telah dibuka sebelumnya, lalu ubahlah tujuan file pada (tamplateURL:) dengan menuliskan file halaman-utama.html yang telah dibuat sebelumnya.
+![](![WhatsApp Image 2020-03-28 at 15 49 28](https://user-images.githubusercontent.com/62317330/77818228-c3191000-710b-11ea-898e-332a11faa150.jpeg))
+
+10. Hasil edit akan ditampilkan pada localhost secara otomatis.
+![](![WhatsApp Image 2020-03-28 at 15 52 14](https://user-images.githubusercontent.com/62317330/77818270-20ad5c80-710c-11ea-9208-a211a9e40e6a.jpeg))
