@@ -4,4 +4,4 @@
 
 ## Cara Instalasi Angular
 
-1. Download 
+1. Melakukan instalasi Node.Js terlebih dahulu (caranya ada pada tugas sebelumnya ) 
