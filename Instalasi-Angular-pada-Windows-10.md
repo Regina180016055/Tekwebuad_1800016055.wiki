@@ -1,6 +1,6 @@
 # Proses Instalasi Angular
 
-****Angular **** adalah sebuah framework javascript yang memungkinkan kita membuat reaktif Single Page Aplication (SPA). Single Page Aplication yaitu aplikasi yang berjalan hanya pada satu halaman, tidak membutuhkan reload page meskipun nampak di url berpindah halaman.Terdapat perbedaan versi yang sangat menjurang di angular, yaitu versi Angular 1 atau AngularJS, Angular 2 dan Angular 4 atau Angular (tidak menggunakan JS).
+Angular adalah sebuah framework javascript yang memungkinkan kita membuat reaktif Single Page Aplication (SPA). Single Page Aplication yaitu aplikasi yang berjalan hanya pada satu halaman, tidak membutuhkan reload page meskipun nampak di url berpindah halaman.Terdapat perbedaan versi yang sangat menjurang di angular, yaitu versi Angular 1 atau AngularJS, Angular 2 dan Angular 4 atau Angular (tidak menggunakan JS).
 
 ## Cara Instalasi Angular
 
@@ -21,4 +21,8 @@
 6. Lalu, muncul tampilan seperti gambar dibawah.
 ![](![WhatsApp Image 2020-03-28 at 14 20 27](https://user-images.githubusercontent.com/62317330/77816666-5f88e580-70ff-11ea-8dd2-cf013dd55b02.jpeg))
 
-7. 
+7. Untuk mengembangkan project yang telah dibuat atau untuk mengedit dan menambahkan design dan slain sebagainya pada project maka buka folder project pada lokasi yg telah ditentukan (buka folder Tekweb1800016055 di local disk c/matriks), lalu buka folder src dan dilanjutkan membuka file index.html . Pada file index diedit dengan sekehendak hati.
+![](![WhatsApp Image 2020-03-28 at 14 27 25](https://user-images.githubusercontent.com/62317330/77816755-49c7f000-7100-11ea-88ed-ffcd9bb44d60.jpeg))
+
+8. Hasil edit akan ditampilkan pada host.
+![](![WhatsApp Image 2020-03-28 at 14 30 50](https://user-images.githubusercontent.com/62317330/77816820-146fd200-7101-11ea-85c4-908affa0c172.jpeg))
