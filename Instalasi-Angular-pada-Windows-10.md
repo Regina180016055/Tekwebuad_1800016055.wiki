@@ -11,3 +11,14 @@
 
 3. Kemudian membuat new angular atau project angular yang baru dengan mengetikkan perintah ng new [nama project tanpa simbol dan disertai dengan angka] lalu klik enter, muncul tawaran untuk merouting angular dan klik y atau yes, lalu muncul pilihan bahasa yang digunakan salah satunya ada css, scss, dll yang pada dasarnya semua bahasa tersebut sama dan tidak jauh berbeda, namun kali ini pilih bahasa scss kemudian enter dan tunggu proses pembuatan atau create project.
 ![](![WhatsApp Image 2020-03-28 at 14 08 03](https://user-images.githubusercontent.com/62317330/77816489-ea68e080-70fd-11ea-82bc-6ef2ed538f23.jpeg))
+
+4. Langkah selanjutnya yaitu, menggunakan project yang telah dibuat dengan mengetikkan perintah ng serve pada cmd.
+![](![WhatsApp Image 2020-03-28 at 14 13 44](https://user-images.githubusercontent.com/62317330/77816542-63683800-70fe-11ea-9f10-4e7f7c79e359.jpeg))
+
+5. Kemudian, buka local host untuk membuka tampilan project yang telah dibuat. Alamat local host dapat dilihat pada hasil akhir dari proses ng serve. (local host :  http://localhost:4200/)
+![](![WhatsApp Image 2020-03-28 at 14 17 36](https://user-images.githubusercontent.com/62317330/77816628-0caf2e00-70ff-11ea-8562-cf8946a6cd17.jpeg))
+
+6. Lalu, muncul tampilan seperti gambar dibawah.
+![](![WhatsApp Image 2020-03-28 at 14 20 27](https://user-images.githubusercontent.com/62317330/77816666-5f88e580-70ff-11ea-8dd2-cf013dd55b02.jpeg))
+
+7. 
