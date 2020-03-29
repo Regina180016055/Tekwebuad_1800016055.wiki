@@ -38,3 +38,22 @@
 
 10. Hasil edit akan ditampilkan pada localhost secara otomatis.
 ![](![WhatsApp Image 2020-03-28 at 15 52 14](https://user-images.githubusercontent.com/62317330/77818270-20ad5c80-710c-11ea-9208-a211a9e40e6a.jpeg))
+
+## Cara Memasukkan Project Angular yang Telah Dibuat Ke Dalam Github dengan Menggunakan Github dekstop
+1. Download Git, kemudian install
+2. download Github Dekstop, kemudian install
+3. kemudian, buka Github dekstop lalu sign in ke akun github yang dimiliki
+4. pilih menu clone
+![](![WhatsApp Image 2020-03-29 at 10 57 56](https://user-images.githubusercontent.com/62317330/77839082-64f03980-71ac-11ea-8231-77a9fef1286a.jpeg))
+5. pilih resposity yang ingin di clone, lalu klik clone
+6. kemudian, masuk ke dalam folder project angular yang ingin di clone (Tekweb1800016055) di windows eksplorer, lalu copy semua data yang ada
+![](![WhatsApp Image 2020-03-28 at 17 20 11](https://user-images.githubusercontent.com/62317330/77839146-d7611980-71ac-11ea-92df-d325358dcec0.jpeg))
+7. Senajutnya, buka Documents - Github - Tekweb1800016055 , kemudian paste data yang telah di copy
+![](![WhatsApp Image 2020-03-29 at 11 04 19](https://user-images.githubusercontent.com/62317330/77839178-10998980-71ad-11ea-8882-26b3436650d6.jpeg))
+8. kemudian, buka kembali github dekstop dan summary mengisi pesan commit (isinya bebas saja)
+![](![WhatsApp Image 2020-03-29 at 11 05 55](https://user-images.githubusercontent.com/62317330/77839202-4a6a9000-71ad-11ea-9ebe-d08103302a51.jpeg))
+9. lalu klik commit - klik origin
+![](![WhatsApp Image 2020-03-29 at 11 09 27](https://user-images.githubusercontent.com/62317330/77839272-c9f85f00-71ad-11ea-92e1-0fa92526018d.jpeg))
+10. Terakhir, cek hasil upload project pada akun Github di repository tempat upload
+![](![WhatsApp Image 2020-03-29 at 11 11 16](https://user-images.githubusercontent.com/62317330/77839312-0926b000-71ae-11ea-9542-a73438690bc1.jpeg))
+
