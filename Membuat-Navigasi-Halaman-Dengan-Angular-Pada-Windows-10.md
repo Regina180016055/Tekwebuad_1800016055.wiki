@@ -45,6 +45,6 @@
 
 3. Kemudian, edit setiap file dan isi script file yang ada sesuai dengan nama file yang ada (dengan nama student), disesuaikan dengan gambar screenshot sebelumnya. Kemudian lakukan langkah 10-13 pada materi langkah pembuatan navigasi halaman dengan cara otomatis. Hasil akhir akan sama seperti cara otomatis 👍 
 
-**Langkah terakhir adalah kirim ke github dengan cara yang sama seperti langkah yang ada pada materi [Instalasi Angular](https://github.com/Regina180016055/Tekwebuad_1800016055/wiki/Instalasi-Angular-pada-Windows-10) **
+**Langkah terakhir adalah kirim ke github dengan cara yang sama seperti langkah yang ada pada materi** [Instalasi Angular](https://github.com/Regina180016055/Tekwebuad_1800016055/wiki/Instalasi-Angular-pada-Windows-10).
 
-**Sekian dulu, terimakasih atas sega bantuannya 👍 **
+**Sekian dulu, terimakasih atas sega bantuannya** 👍 
