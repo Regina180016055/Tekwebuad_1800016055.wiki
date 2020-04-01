@@ -15,4 +15,4 @@
 10. Pada file app-routing.module.ts.html harus menambahkan "*import { HOMEComponent } from './pages/home/home.component';*" di bagian atas, dan menambahkan object baru pada router yaitu " *path:'home',component:HOMEComponent* ".
 11. Kemudian, pada file navigasi-utama.html tambahkan " *routerLink="/home"* " setelah perintah *href* pada line *HOME*
 12. Jalankan LocalHost pada Google Crome atau sejenisnya, klik navigasi HOME dan akan muncul tulisan " *Tampilan untuk halaman home . . . * " pada bagian bawah.
-13. Munculnya tulisan pada bagian bawah saat mengklik home karena adanya script (<router-outlet></router-outlet>) pada file navigasi-uatama.html yang dapat memanggil home.component.html yang dimliki oleh home.
+13. Munculnya tulisan pada bagian bawah saat mengklik home karena adanya script (<router-outlet></router-outlet>) pada file navigasi-uatama.html yang dapat memanggil home.component.html yang dimliki oleh home. Sehingga tulisan bagian bawah tersebut dapat diedit sesuai kebutuhan.
