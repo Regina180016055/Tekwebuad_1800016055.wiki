@@ -4,12 +4,19 @@
 ## Langkah Pembuatan Navigasi Halaman Dengan Cara Otomatis
 
 1. Menjalankan Project angular yang telah dibuat dengan perintah "*ng-serve*" pada cmd.
-2. Membuat file html dengan judul "*navigasi-halaman*" akan tetapi dapat juga menggunakan file html sebelumnya yaitu "*halaman-utama*" akan tetapi untuk kali ini membuat yang baru agar lebih tertata filenya.
-3. Membuat script html seperti gambar dibawah ini.
-4. Membuka 3 file yang ada pada folder app
-5. Masuk ke dalam folder project angular (Tekweb1800016055)
-6. Kemudian, klik kanan dan pilih "*Git Bash*"
+![WhatsApp Image 2020-04-01 at 17 34 33](https://user-images.githubusercontent.com/62317330/78143657-259e4300-7461-11ea-91d8-9962efa17e1f.jpeg)
+2. Membuka file *halaman-utama.html* lalu membuat script html seperti gambar dibawah ini.
+![WhatsApp Image 2020-04-01 at 21 43 20](https://user-images.githubusercontent.com/62317330/78144176-d99fce00-7461-11ea-9635-965d4bfd1306.jpeg)
+
+4. Membuka 3 file yang ada pada folder app, yaitu : 
+![WhatsApp Image 2020-04-01 at 21 45 18](https://user-images.githubusercontent.com/62317330/78144425-2d121c00-7462-11ea-873c-cf7153c92f2d.jpeg)
+
+5. Masuk ke dalam folder project angular (Tekweb1800016055). Kemudian, klik kanan dan pilih "*Git Bash*"
+![WhatsApp Image 2020-04-01 at 21 47 41 (1)](https://user-images.githubusercontent.com/62317330/78146310-92670c80-7464-11ea-90e4-4d13f74f7aaa.jpeg)
+
 7. Lalu, muncul console dan ketikkan perintah untuk membuat page baru yaitu "*ng generate component pages/home*".
+![WhatsApp Image 2020-04-01 at 19 23 16](https://user-images.githubusercontent.com/62317330/78146054-3ac8a100-7464-11ea-8dc5-6129aa559d28.jpeg)
+
 8. Membuka folder app pada folder project angular (Tekweb1800016055) kemudian akan terbuat dengan otomatis folder pages yang berisikan folder home yang telah dibuat sebelumnya.
 9. Kemudian, pada file app.module.ts.html akan secara otomatis muncul "*import { HOMEComponent } from './pages/home/home.component';*", dan pada bagian declarations nya tambahkan dengan "*HOMEComponent*".
 10. Pada file app-routing.module.ts.html harus menambahkan "*import { HOMEComponent } from './pages/home/home.component';*" di bagian atas, dan menambahkan object baru pada router yaitu " *path:'home',component:HOMEComponent* ".
