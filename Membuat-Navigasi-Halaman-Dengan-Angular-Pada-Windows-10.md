@@ -19,4 +19,6 @@
 
 ## Langkah Pembuatan Navigasi Halaman Dengan Cara Manual
 
-1. 
+1. Membuka lokasi file project angular (Tekweb1800016055), kemudian menuju ke folder *..\src\app\pages* , kemudian buat new folder dengan nama student
+2. Copy seluruh isi dari folder home ke folder student yang baru saja di buat
+3. Kemudian, edit setiap file yang ada 
